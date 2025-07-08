@@ -19,3 +19,5 @@ Using the 3D printer and laser cutter felt exciting—seeing designs turn into p
 **Next Steps**
 
 Finish assembling the stamp completely. Keep testing the drone and start documenting our process clearly, especially on GitHub.
+
+![](https://photos.google.com/share/AF1QipMrj4xzXf9TJ85onwXlWIUdo65Ug2r9YXOdBxdfAEtICMeGBmH7_u1-Jm-CGKZmYw/photo/AF1QipNYxEwsBvvPfzh6sV_pdks-yPiTkAi-uR1uWQSZ?key=ZGtieXc1YTNpRmVqOFg5X3RPTmxqbnMwanhEaHdB)
