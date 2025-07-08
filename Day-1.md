@@ -20,3 +20,11 @@ The day was packed, but hands-on activities like soldering and testing the drone
 **Next Steps**
 
 We need to test how much weight the drone can carry. We're planning to use bolts as part of our setup and will explore how they affect lift.
+
+
+https://photos.google.com/share/AF1QipMrj4xzXf9TJ85onwXlWIUdo65Ug2r9YXOdBxdfAEtICMeGBmH7_u1-Jm-CGKZmYw/photo/AF1QipPj9SitsvtZltQ5csOP1R--uugyMbN2piGhC7Ai?key=ZGtieXc1YTNpRmVqOFg5X3RPTmxqbnMwanhEaHdB
+https://photos.google.com/share/AF1QipMrj4xzXf9TJ85onwXlWIUdo65Ug2r9YXOdBxdfAEtICMeGBmH7_u1-Jm-CGKZmYw/photo/AF1QipNwAkVEUPdwAnhtd5EtZ7RB395quQGesrZ8H0wr?key=ZGtieXc1YTNpRmVqOFg5X3RPTmxqbnMwanhEaHdB
+https://photos.google.com/share/AF1QipMrj4xzXf9TJ85onwXlWIUdo65Ug2r9YXOdBxdfAEtICMeGBmH7_u1-Jm-CGKZmYw/photo/AF1QipMaXG3gVGpeFt1ooIskXf6aea6ihYwY1LkVc6oN?key=ZGtieXc1YTNpRmVqOFg5X3RPTmxqbnMwanhEaHdB
+https://photos.google.com/share/AF1QipMrj4xzXf9TJ85onwXlWIUdo65Ug2r9YXOdBxdfAEtICMeGBmH7_u1-Jm-CGKZmYw/photo/AF1QipOX5UtVoVqxp2UKAbmHAfJ6FZ3oWWYARQBUl_Iv?key=ZGtieXc1YTNpRmVqOFg5X3RPTmxqbnMwanhEaHdB
+https://photos.google.com/share/AF1QipMrj4xzXf9TJ85onwXlWIUdo65Ug2r9YXOdBxdfAEtICMeGBmH7_u1-Jm-CGKZmYw/photo/AF1QipMDZeOOCiGudZFkkRiX0UAyRHNb2HPbxNZZUvFj?key=ZGtieXc1YTNpRmVqOFg5X3RPTmxqbnMwanhEaHdB
+https://photos.google.com/share/AF1QipMrj4xzXf9TJ85onwXlWIUdo65Ug2r9YXOdBxdfAEtICMeGBmH7_u1-Jm-CGKZmYw/photo/AF1QipPPyIUBvRz8Zq799DDTPV4GjIokECUVnBhB9bV2?key=ZGtieXc1YTNpRmVqOFg5X3RPTmxqbnMwanhEaHdB
