@@ -1,6 +1,7 @@
 Welcome to the AeroRelief wiki!
 
 **Objective**
+
 To get comfortable with the space, meet everyone, and begin our project planning and technical learning.
 
 **What We Did**
