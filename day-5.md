@@ -1,4 +1,4 @@
-**Objective: **
+**Objective:**
 
 To build and test a lightweight drone system capable of delivering small payloads, controlled via Bluetooth using an ESP32 and servo mechanism.
 
