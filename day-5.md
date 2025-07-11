@@ -1,24 +1,15 @@
-**Objective:**
 
-To build and test a lightweight drone system capable of delivering small payloads, controlled via Bluetooth using an ESP32 and servo mechanism.
+**Objective:**
+To modify our CAD model and improve the electrical setup so that the battery effectively powers both the drone and the ESP module.
 
 **What We Did:**
 
-Tested the drone’s lift capacity using different payload weights 
-Started printing our parts for the oayload delivery and pick up
-managed to figure how to use only one servo motor for both the ESP32 and the mechanism we added
-Troubleshot the code several times and sought help from our mentor.
-Successfully got the servo to work with the phone Bluetooth input.
+We edited our initial CAD model because the original box was too small and didn’t meet the design requirements. We also redesigned the electrical connection so that the battery now powers both the drone and the ESP module simultaneously. This was necessary because our previous setup—where the initial cell was used—did not supply enough power to the motor.
 
-**Observation:**
+**Observations:**
 
-Parts are being printed fast and should be done by the end of the day
-Drone can lift around 30g easily 
-Circuit and servo setup work when triggered via phone Bluetooth.
-Initial coding attempts failed, but debugging with guidance led to a working solution.
+The new configuration seems more efficient, and the redesigned CAD model better accommodates our components. The updated power setup ensures that both the ESP and drone can run on the same power source, streamlining the system. However, we haven’t yet tested the box on the actual drone.
 
 **Next Steps:**
 
-Find a suitable battery that balances power, size, and weight.
-Design and 3D print a box to hold and release the medicines safely.
-Further test the system with the box and under real flight conditions.
+Tomorrow, we plan to add the new box to the drone and test the entire setup to ensure everything fits properly and functions as intended.
